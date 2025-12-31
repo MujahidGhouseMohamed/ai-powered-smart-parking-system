@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# YOLO / Training outputs
+runs/
+weights/
+*.pt
+
+# Dataset (DO NOT COMMIT)
+datasets/
+data/
+PKLot/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
